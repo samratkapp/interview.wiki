@@ -337,7 +337,6 @@ mongorestore
 
 -------------------------
 1) What do you understand by NoSQL databases? Is MongoDB a NoSQL database? explain.
-
 At the present time, the internet is loaded with big data, big users, big complexity etc. and also becoming more complex day by day. NoSQL is answer of all these problems, It is not a traditional database management system, not even a relational database management system (RDBMS). NoSQL stands for "Not Only SQL". NoSQL is a type of database that can handle and sort all type of unstructured, messy and complicated data. It is just a new way to think about the database.
 
 Yes. MongoDB is a NoSQL database.
@@ -421,30 +420,24 @@ By default, the_id collection is created for every collection by MongoDB.
 Namespace is a concatenation of the database name and the collection name. Collection, in which MongoDB stores BSON objects.
 
 16) Can journaling features be used to perform safe hot backups?
-Yes.
+   Yes.
 
 17) Why does Profiler use in MongoDB?
-
 MongoDB uses a database profiler to perform characteristics of each operation against the database. You can use a profiler to find queries and write operations
 
 18) If you remove an object attribute, is it deleted from the database?
-
 Yes, it be. Remove the attribute and then re-save() the object.
 
 19) In which language MongoDB is written?
-
 MongoDB is written and implemented in C++.
 
 20) Does MongoDB need a lot space of Random Access Memory (RAM)?
-
 No. MongoDB can be run on small free space of RAM.
-
 
 21) What language you can use with MongoDB?
 MongoDB client drivers supports all the popular programming languages so there is no issue of language, you can use any language that you want.
 
 22) Does MongoDB database have tables for storing records?
-
 No. Instead of tables, MongoDB uses "Collections" to store data.
 
 23) Do the MongoDB databases have schema?
@@ -454,21 +447,18 @@ Yes. MongoDB databases have dynamic schema. There is no need to define the struc
 MongoDB's cache is not configurable. Actually MongoDb uses all the free spaces on the system automatically by way of memory mapped files.
 
 25) How to do Transaction/locking in MongoDB?
-
 MongoDB doesn't use traditional locking or complex transaction with Rollback. MongoDB is designed to be light weighted, fast and predictable to its performance. It keeps transaction support simple to enhance performance.
 
 26) Why 32 bit version of MongoDB are not preferred ?
 Because MongoDB uses memory mapped files so when you run a 32-bit build of MongoDB, the total storage size of server is 2 GB. But when you run a 64-bit build of MongoDB, this provides virtually unlimited storage size. So 64-bit is preferred over 32-bit.
 
 27) Is it possible to remove old files in the moveChunk directory?
-
 Yes, These files can be deleted once the operations are done because these files are made as backups during normal shard balancing operation. This is a manual cleanup process and necessary to free up space.
 
 28) What will have to do if a shard is down or slow and you do a query?
 If a shard is down and you even do query then your query will be returned with an error unless you set a partial query option. But if a shard is slow them Mongos will wait for them till response.
 
 29)Explain the covered query in MongoDB.
-
 A query is called covered query if satisfies the following two conditions:
 
 The fields used in the query are part of an index used in the query.
@@ -479,25 +469,20 @@ Covered query makes the execution of the query faster because indexes are stored
 Covered query makes the fields are covered in the index itself, MongoDB can match the query condition as well as return the result fields using the same index without looking inside the documents.
 
 31) What is sharding in MongoDB?
-
 In MongoDB, Sharding is a procedure of storing data records across multiple machines. It is a MongoDB approach to meet the demands of data growth. It creates horizontal partition of data in a database or search engine. Each partition is referred as shard or database shard.
 
 32) What is replica set in MongoDB?
-
 A replica can be specified as a group of mongo instances that host the same data set. In a replica set, one node is primary, and another is secondary. All data is replicated from primary to secondary nodes.
 
 33) What is primary and secondary replica set in MongoDB?
-
 In MongoDB, primary nodes are the node that can accept write. These are also known as master nodes. The replication in MongoDB is single master so, only one node can accept write operations at a time.
 
 Secondary nodes are known as slave nodes. These are read only nodes that replicate from the primary.
 
 34) By default, which replica sets are used to write data?
-
 By default, MongoDB writes data only to the primary replica set.
 
 35) What is CRUD in MongoDB?
-
 MongoDB supports following CRUD operations:
 
 Create
@@ -511,16 +496,13 @@ MongoDB uses BSON to represent document structures.
 Yes. If you remove a document from database, MongoDB will remove it from disk too.
 
 38) Why are MongoDB data files large in size?
-
 MongoDB doesn't follow file system fragmentation and pre allocates data files to reserve space while setting up the server. That's why MongoDB data files are large in size.
 
 39) What is a storage engine in MongoDB?
 A storage engine is the part of a database that is used to manage how data is stored on disk.
-
 For example: one storage engine might offer better performance for read-heavy workloads, and another might support a higher-throughput for write operations.
 
 40) Which are the storage engines used by MongoDB?
-
 MMAPv1 and WiredTiger are two storage engine used by MongoDB.
 
 41) What is the usage of profiler in MongoDB?
@@ -529,7 +511,6 @@ A database profiler is used to collect data about MongoDB write operations, curs
 The database profiler writes all the data it collects to the system. profile collection, which is a capped collection.
 
 42) Is it possible to configure the cache size for MMAPv1 in MongoDB?
-
 No. it is not possible to configure the cache size for MMAPv1 because MMAPv1 does not allow configuring the cache size.
 
 
@@ -549,8 +530,6 @@ Redis is hard to code but MongoDB is easy.
 For more information: click here
 
 46) What is the difference between MongoDB and CouchDB?
-
-
 Difference between MongoDB and CouchDB:
 
 MongoDB is faster than CouchDB while CouchDB is safer than MongoDB.
@@ -559,7 +538,6 @@ MongoDB serializes JSON data to BSON while CouchDB doesn't store data in JSON fo
 For more information: click here
 
 47) What is the difference between MongoDB and Cassandra?
-
 Difference between MongoDB and Cassandra:
 
 MongoDB is cross-platform document-oriented database system while Cassandra is high performance distributed database system.
@@ -568,7 +546,6 @@ MongoDB is easy to administer in the case of failure while Cassandra provides hi
 For more information: click here
 
 48) Is there any need to create database command in MongoDB?
-
 You don't need to create a database manually in MongoDB because it creates automatically when you save the value into the defined collection at first time.
 --------------------------------------
 
@@ -592,16 +569,16 @@ Question: What is Mongo shell?
 Answer: Mongo shell is a JavaScript interface to MongoDB that can be used to query and update data. It is interactive and can also be used to do administrative operations.
 
 Question: How does MongoDB store data?
-Answer: Being document-based, MongoDB stores documents in BSON or Binary JavaScript Object notation which is the binary encoded format of JSON.
+- Answer: Being document-based, MongoDB stores documents in BSON or Binary JavaScript Object notation which is the binary encoded format of JSON.
 
 Question: What type of NoSQL database is MongoDB?
-Answer: It is a document database that contains documents having key-value pairs, key-array pairs, and nested documents.
+- Answer: It is a document database that contains documents having key-value pairs, key-array pairs, and nested documents.
 
 
 
 
 Question: List out the important features of MongoDB.
-Answer: Important features of MongoDB are –
+- Answer: Important features of MongoDB are –
 
 It is a schema-less database
 No complex joins
@@ -610,27 +587,26 @@ Features like aggregation, sharding, and replication make it easy to use.
 Cross-platform and document-based
 Automatic fail-over and high-availability
 Question: What are the data models in MongoDB?
-Answer: Data modeling depends on the structure of documents. In MongoDB,
+- Answer: Data modeling depends on the structure of documents. In MongoDB,
 
 Related data can be embedded in a single document structure (Embedded data model)
 Through references from one document to another, the relationship between data is stored (Normalized data model)
 Question: MongoDB is called a schema-less database. Is it true? How to create the schema in MongoDB?
-Answer: It would be more appropriate to say that MongoDB has dynamically typed schema because it relies on JSON which is a schema-free data structure. To create a schema, create and insert a document. Once a document is inserted, a corresponding collection will be created in the database.
+- Answer: It would be more appropriate to say that MongoDB has dynamically typed schema because it relies on JSON which is a schema-free data structure. To create a schema, create and insert a document. Once a document is inserted, a corresponding collection will be created in the database.
 
 Question: What is a namespace in MongoDB?
-Answer: A namespace is the concatenation of the database name and collection name. Example – students.the subject, where students are the database and subject, is the collection.
+- Answer: A namespace is the concatenation of the database name and collection name. Example – students.the subject, where students are the database and subject, is the collection.
 
 
 Question: How do you perform CRUD operations in MongoDB?
-Answer:
-
+- Answer:
 C – Create – db.collection.insert();
 R – Read – db.collection.find();
 U – Update – db.collection.update();
 D – Delete – db.collection.remove({“fieldname” : ”value”});
-Question: What are the differences between MySQL and MongoDB?
-Answer:
 
+Question: What are the differences between MySQL and MongoDB?
+- Answer:
 MySQL	MongoDB
 Written in C and C++	Written in C++ and JavaScript
 Follows RDBMS database structure	Document-based structure
@@ -645,13 +621,13 @@ Answer: You can add document validator on the collections starting MongoDB 3.2. 
 
 Question: What is ObjectId? How is it structured?
 Answer: ObjectId is a class which is the default primary key for the document in MongoDB. It is found in the _id field of the inserted document. It is a 12-byte BSON type generated using a default algorithm. The structure is –
-
 A 4-byte value that represents seconds since Unix epoch
 3-byte machine id
 2-byte process id
 3-bytes counter that starts with a random number
+
 Question: What is BSON?
-Answer: BSON or binary JSON is the binary encoded format of JSON. It extends JSON and provides more data types and fields.
+- Answer: BSON or binary JSON is the binary encoded format of JSON. It extends JSON and provides more data types and fields.
 
 Question: How does MongoDB do indexing?
 Answer: Indexing is done using ensureIndex() method. Syntax –
@@ -663,12 +639,11 @@ Answer: Default index created for the new collection is _id
 Question: What is sharding in MongoDB?
 Answer: MongoDB meets the data growth using Sharding, which means sorting data records across various machines. Each shard is a replica set.
 
-
 Question: What is a covered query and why is it important?
-Answer: In a covered query, all the fields used in the query have the index created. The results returned should also be part of the index. Due to this, MongoDB fetches the results without actually looking inside documents, thus saving time and increasing efficiency.
+- Answer: In a covered query, all the fields used in the query have the index created. The results returned should also be part of the index. Due to this, MongoDB fetches the results without actually looking inside documents, thus saving time and increasing efficiency.
 
 Question: What is replication and what are the primary and secondary replica sets?
-Answer: Replication means synchronizing the data across multiple servers. It increases data availability. If a single server is lost, data is still intact in the other servers.
+- Answer: Replication means synchronizing the data across multiple servers. It increases data availability. If a single server is lost, data is still intact in the other servers.
 
 Primary replica set – MongoDB writes data only to primary or master replica set.
 Secondary replica set – secondary or slave nodes can accept only reads. They replicate from the primary.
@@ -676,23 +651,18 @@ Question: Name the 2 storage engines using MongoDB?
 Answer: MMAPv1 and WiredTiger are the 2 storage engines used by MongoDB.
 
 Question: How to create and drop a collection in MongoDB?
-Answer:
-
+- Answer:
 Create collection – db.createCollection();
 Drop collection – db.collection.drop();
 Question: What is journaling and how does it work?
 Answer: MongoDB ensures data integrity by using an on-disk journal that is created for every write. In case of a server crash, the journal can be used to track the writes that were not written to the disk or data files.
-
-
 Journal Mechanics in MongoDB
 
 Question: How can you store images, videos and other large files in MongoDB?
-Answer: Large files are stored in MongoDB using the GridFS specification.
+- Answer: Large files are stored in MongoDB using the GridFS specification.
 
 Question: Compare CouchDB and MongoDB.
-Answer:
-
-
+- Answer:
 CouchDB	MongoDB
 The data model is document oriented i.e. JSON	Uses BSON which is an extension of JSON
 Uses HTTP/REST for querying	Uses standard protocol over TCP/IP
@@ -703,8 +673,7 @@ Question: In what ways is MongoDB better than MySQL? Explain.
 Answer: MongoDB has a flexible data model wherein the schema can be expanded based on business needs. Also, MongoDB is faster and can handle more data types to manage real-time applications better.
 
 Question: What are the different index types in MongoDB?
-Answer:
-
+- Answer:
 Default – this is the _id that MongoDB creates
 Single field – for indexing and sorting on a single field
 Compound – for multiple fields
@@ -712,35 +681,35 @@ Multi-key – for indexing array data
 Hashed – indexes the hashes of a field value
 Geospatial – to query geospatial(location) data
 Question: What is an ACID transaction? Does MongoDB support it?
-Answer: ACID stands for Atomicity, Consistency, Isolation, and Durability. The transaction manager ensures these attributes are taken care of. Yes, MongoDB version 4.0 supports ACID.
+- Answer: ACID stands for Atomicity, Consistency, Isolation, and Durability. The transaction manager ensures these attributes are taken care of. Yes, MongoDB version 4.0 supports ACID.
 
 
 Question: Explain the role of profiler in MongoDB.
-Answer: A profiler is an in-built tool that finds out the slow and resource-intensive queries and provides query-level insights. You as a dba can analyze the queries. Profiler stores all the data in system.profile collection.
+- Answer: A profiler is an in-built tool that finds out the slow and resource-intensive queries and provides query-level insights. You as a dba can analyze the queries. Profiler stores all the data in system.profile collection.
 
 Question: How does MongoDB handle transactions and locks?
-Answer: MongoDB uses multi-granularity locking wherein operations can be locked at the global, database or collection level. It is up to the storage engines to implement the level of concurrency. For example, in WiredTiger, it is at document-level. For reads, there is a shared locking mode, while for write there is an exclusive locking mode.
+- Answer: MongoDB uses multi-granularity locking wherein operations can be locked at the global, database or collection level. It is up to the storage engines to implement the level of concurrency. For example, in WiredTiger, it is at document-level. For reads, there is a shared locking mode, while for write there is an exclusive locking mode.
 
  
 
 Question: What is the command to list all the indexes in a collection?
-Answer: The command is db.collection.getIndexes();
+- Answer: The command is db.collection.getIndexes();
 
 Question: How does MongoDB do text search?
-Answer: Text search can be done using text index. Example –
+- Answer: Text search can be done using text index. Example –
 
 db.collection_name.ensureIndex();
 Question: What is the default interval to write updates to the disk?
-Answer: The default interval is 60 seconds.
+- Answer: The default interval is 60 seconds.
 
 Question: Explain aggregation in MongoDB.
-Answer: Aggregation groups values from different documents and performs operations on the data to return a single result. There are 3 ways in which MongoDB performs aggregation –
+- Answer: Aggregation groups values from different documents and performs operations on the data to return a single result. There are 3 ways in which MongoDB performs aggregation –
 
 Aggregation pipeline
 Map-reduce function
 Single purpose aggregation methods
 Question: State the difference between find() and limit() method.
-Answer: find() – displays only selected data rather than all the data of a document. For example, if your document has 4 fields but you want to show only one, set the required field as 1 and others as 0.
+- Answer: find() – displays only selected data rather than all the data of a document. For example, if your document has 4 fields but you want to show only one, set the required field as 1 and others as 0.
 
 db.COLLECTION_NAME.find({},);
 limit() – limit function limits the number of records fetched. For example, if you have 7 documents but want to display only the first 4 documents in a collection, use limit. Syntax –
@@ -748,7 +717,7 @@ limit() – limit function limits the number of records fetched. For example, if
 db.COLLECTION_NAME.find().limit(NUMBER);
 Question: How does concurrency affect primary replica set?
 
-Answer: When the collection changes are written to primary, MongoDB writes the same to a special collection in the local database, called the primary’s oplog. Hence, both the collection’s database and local database are locked.
+- Answer: When the collection changes are written to primary, MongoDB writes the same to a special collection in the local database, called the primary’s oplog. Hence, both the collection’s database and local database are locked.
 
 Question: Give an example of insert, delete and update statement in MongoDB.
 
@@ -778,11 +747,11 @@ db.books.save(
  }
 )
 Question: What have capped collections?
-Answer: Capped collections are fixed-size collection and insert and retrieve data based on insertion order. If a collection’s space is full, the oldest records will be overwritten by the new documents in the collection.
+- Answer: Capped collections are fixed-size collection and insert and retrieve data based on insertion order. If a collection’s space is full, the oldest records will be overwritten by the new documents in the collection.
 
 
 Question: Explain the purpose of map-reduce command in Mongo-DB.
-Answer: Map-reduce is a method of performing aggregation.
+- Answer: Map-reduce is a method of performing aggregation.
 
 Map function emits key-value pair specified.
 Reduce function combines the key value pair and returns the aggregation result.
@@ -794,20 +763,19 @@ db.collection.mapReduce(
 </pre.
  ) 
 Question: List some of the data types supported by MongoDB.
-Answer: Some data types are Numbers, String, Array, Binary data, Boolean, Date, Regular expressions, ObjectId, etc…
+- Answer: Some data types are Numbers, String, Array, Binary data, Boolean, Date, Regular expressions, ObjectId, etc…
 
 Question: How can applications access real-time data changes in MongoDB?
-Answer: Applications can access real-time data changes using Change streams which acts as a subscriber to all the collection operations like insert, delete and update.
+- Answer: Applications can access real-time data changes using Change streams which acts as a subscriber to all the collection operations like insert, delete and update.
 
 Question: What are the commands to create a backup of the data and restore the data?
-Answer: Use the command mongodump to create a backup.
+- Answer: Use the command mongodump to create a backup.
 
 
 Use the command mongorestore [backup_path] to restore the data.
 
 Question: Explain the difference between MongoDB and Cassandra?
-Answer:
-
+- Answer:
 Parameters	MongoDB	Cassandra
 Structure of Data	Best database to use when there is no clear structure of the data, i.e. data is a mix of structured and unstructured.	Works for both unstructured and structured data, especially when the database is expected to grow dynamically.
 Data Model	Has a rich and expressive data model, which is data-oriented. Any data structure can be easily represented.	Traditional model with rows and columns as in a table. Each column is of a specific type, which makes the structure organized.
@@ -815,8 +783,9 @@ Number of Master Nodes	There is only one master node in the cluster, which contr
 Secondary Indexes	It is easy to index any property because the secondary indexes are first-class constructs.	Secondary indexes are limited to single columns and have less flexibility.
 Scalability	For data to be written in slave nodes, it has to pass through the single master node, so scalability is less.	Since there are many master nodes, data is present in multiple nodes. Hence, the scalability is high.
 Aggregation Framework	Built-in aggregation framework.	No built-in aggregation framework.
+
 Question: Can MongoDB Support foreign key constraints?
-Answer: No, MongoDB doesn’t support foreign key constraints. Because of the document structure, MongoDB provides flexible ways to define relationships.
+- Answer: No, MongoDB doesn’t support foreign key constraints. Because of the document structure, MongoDB provides flexible ways to define relationships.
 
 
 Question: What are indexes in MongoDB?
@@ -826,33 +795,31 @@ Question: What is a Storage Engine in MongoDB?
 Answer: It is a component of the database that manages how data is stored in the memory and disk both. MongoDB provides support for multiple storage engines that helps in better performance for different workloads. The default storage engine is WiredTiger (MongoDB3.2), which is well-suited for most workloads.
 
 Question: Explain the working mechanism Journaling work in MongoDB?
-Answer: Journaling is used to recover information after the last checkpoint when MongoDB exits unexpectedly. The storage engine (WiredTiger) creates a journal record for each of the clients that initiated the write operation. If there is an update, a single journal record records the update operation as well as index modifications. Journal records are stored using in-memory buffering. Journal files are stored under the ‘journal’ directory created by MongoDB. Read more details.
+- Answer: Journaling is used to recover information after the last checkpoint when MongoDB exits unexpectedly. The storage engine (WiredTiger) creates a journal record for each of the clients that initiated the write operation. If there is an update, a single journal record records the update operation as well as index modifications. Journal records are stored using in-memory buffering. Journal files are stored under the ‘journal’ directory created by MongoDB. Read more details.
 
 Question: Is it possible to configure the cache size for MMAPv1?
-Answer: It is not possible to configure the cache size for MMAPv1. MongoDB uses all the free memory automatically through memory-mapped files.
+- Answer: It is not possible to configure the cache size for MMAPv1. MongoDB uses all the free memory automatically through memory-mapped files.
 
 Question: Explain GridFS in MongoDB?
-Answer: GridFS stores and retrieves large files like images, audio and video files etc. Although the limit to store a file is 16MB, GridFS can store files with size greater than that. GridFS breaks the file into chunks and stores each chunk as a different document of maximum size 255k. It uses two collections, fs.chunks and fs.files for storing chunks and metadata, respectively.
+- Answer: GridFS stores and retrieves large files like images, audio and video files etc. Although the limit to store a file is 16MB, GridFS can store files with size greater than that. GridFS breaks the file into chunks and stores each chunk as a different document of maximum size 255k. It uses two collections, fs.chunks and fs.files for storing chunks and metadata, respectively.
 
 
 Question: Is it possible to run multiple Javascript operations in a MongoDB instance?
-Answer: Yes, we can run multiple JS operations in a MongoDB instance. Through the mongo shell instance, we can specify the name of the JavaScript file to be run on the server. The file can contain any number of JS operations.
+- Answer: Yes, we can run multiple JS operations in a MongoDB instance. Through the mongo shell instance, we can specify the name of the JavaScript file to be run on the server. The file can contain any number of JS operations.
 
 Question: MongoDB is the best NoSQL Database? How and why?
-Answer: MongoDB is the most suitable NoSQL database for data analytics as well as web application development. It can help developers and data scientists get insights from the stored data, unlike Hadoop, which requires experts to analyze data.
+- Answer: MongoDB is the most suitable NoSQL database for data analytics as well as web application development. It can help developers and data scientists get insights from the stored data, unlike Hadoop, which requires experts to analyze data.
 
 MongoDB allows for efficient data manipulation and administration capabilities. The support for multiple JavaScript operations and Javascript-based MEAN stack add to the popularity of MongoDB. Sharding for horizontal scaling and aggregation framework to build pipelines made MongoDB fast and efficient and hence the best database to use.
 
 Question: Explain the process of Transaction/Locking in MongoDB?
-Answer: MongoDB supports multi-granular locking with read and write locks.
+- Answer: MongoDB supports multi-granular locking with read and write locks.
 
 There are three types of locking mechanisms possible in MongoDB:
-
 Global level
 Database level
 Collection level
 The implementation also depends on the individual storage engine. There are four modes of locking:
-
 
 R(shared lock),
 W(exclusive lock),
@@ -861,8 +828,7 @@ w(intent exclusive lock).
 To read more, visit the official documentation page.
 
 Question: Explain how MongoDB is different from RDBMS?
-Answer:
-
+- Answer:
 Parameters	RDBMS	MongoDB
 Definition	It is a relational database management system.	It is a non-relational DB.
 Working	Works on relationships between tables that use rows and columns.	Document oriented system using documents and fields.
@@ -874,7 +840,7 @@ Support for Joins	Supports complex joins.	No support for joins.
 Query Language	Uses SQL for querying the database.	BSON is used for database querying.
 Support for Javascript	No support for JavaScript-based clients to query the database.	Provision for Javascript-based clients to query the database.
 Question: Explain the procedure of starting the MongoDB server/ instance?
-Answer: To start a MongoDB instance, follow the steps as below:
+- Answer: To start a MongoDB instance, follow the steps as below:
 
 
 First, open the command prompt and run mongod.exe.
@@ -882,7 +848,7 @@ Alternatively, you can move to the path where MongoDB is installed, for example,
 Navigate to the bin folder, locate the mongod.exe and double click the same to execute it.
 You can also navigate to the required folder, for example, “C: MongoDB/bin” and type mongo to connect MongoDB through the shell.
 Question: How do you refer to the current database in a statement? (by using db)
-Answer: Current database is referred to as ‘db’. Example – db.collection.find();
+- Answer: Current database is referred to as ‘db’. Example – db.collection.find();
 
 If you are looking for more no-SQL-database-based interview questions, here is a great course that will help you prepare well for MongoDB interviews: MongoDB Interviews Questions and Answers.
 
